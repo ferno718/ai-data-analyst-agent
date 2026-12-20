@@ -1,0 +1,9 @@
+OLLAMA_BASE_URL = "http://localhost:11434"
+CHAT_MODEL = "qwen2.5:1.5b"
+EMBEDDING_MODEL = "nomic-embed-text"
+CHUNK_SIZE = 1000
+CHUNK_OVERLAP = 150
+TOP_K = 4
+DATABASE_PATH = "chroma_db"
+COLLECTION_NAME = "my_documents"
+SIMILARITY_THRESHOLD = 1.5

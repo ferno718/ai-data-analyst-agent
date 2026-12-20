@@ -1,0 +1,35 @@
+ARTIFICIAL INTELLIGENCE AND DATA ANALYTICS
+
+Data analytics is the process of examining data
+to identify patterns, trends and useful insights.
+
+Machine learning is a branch of artificial
+intelligence that enables computer systems to
+learn patterns from data.
+
+Supervised learning uses labelled datasets to
+train models. Examples include classification
+and regression.
+
+Unsupervised learning identifies patterns in
+unlabelled datasets. Examples include clustering.
+
+Natural Language Processing allows computers
+to process and understand human language.
+
+Retrieval-Augmented Generation combines document
+retrieval with large language models. It allows
+an AI application to retrieve relevant information
+from external knowledge sources before generating
+an answer.
+
+Vector databases store numerical representations
+called embeddings. They support similarity search
+to retrieve information based on semantic meaning.
+
+Model evaluation measures how effectively a model
+performs. Common classification metrics include
+accuracy, precision, recall and F1-score.
+
+AI applications can be deployed using APIs,
+containers and cloud infrastructure.
