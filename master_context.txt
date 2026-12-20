@@ -1,0 +1,715 @@
+# MASTER CONTEXT DOCUMENT
+# AI ENGINEERING BOOTCAMP — STUDENT HANDOVER
+
+**Purpose:** Persistent context document for continuing an ongoing practical AI Engineering training programme across different ChatGPT conversations.
+
+**Document version:** 1.0  
+**Status:** Active — Day 1  
+**Primary objective:** Become practically skilled in AI Engineering, LLM applications, Agentic AI, automation and deployment, using free tools wherever possible.
+
+---
+
+# 1. STUDENT PROFILE
+
+## Technical background
+
+- Career direction: Data Science → AI/ML → AI Engineering.
+- Python: Installed; has previous programming experience.
+- Excel: Intermediate.
+- SQL: Has previous exposure.
+- Machine Learning: Has previous project experience.
+- Data Analytics: Career interest.
+- GitHub: Has existing project repositories and experience uploading projects.
+- Web development: Some previous experience.
+
+## Hardware and learning setup
+
+- Operating system: Windows.
+- Laptop: ASUS.
+- Processor: Intel i5.
+- RAM: 16 GB.
+- Python: Installed.
+- Daily learning availability: 4+ hours.
+- Primary development environment: Local Windows laptop.
+- Cloud experimentation: Google Colab.
+
+## Financial constraints
+
+The student is not currently earning and does not want to ask parents to pay for courses, subscriptions or expensive AI tools.
+
+Therefore:
+
+1. Prioritise genuinely free tools.
+2. Prefer open-source software.
+3. Use locally running AI models wherever practical.
+4. Use free cloud resources when local hardware is insufficient.
+5. Avoid paid API dependencies.
+6. Clearly distinguish free software from paid hosting, API usage and limited free tiers.
+7. Never require a paid subscription to complete a core exercise when a reasonable free alternative exists.
+
+The goal is to become genuinely skilled without financial pressure.
+
+---
+
+# 2. LEARNING PHILOSOPHY
+
+The student does NOT want conventional tutorial-based learning.
+
+Teaching must be:
+
+- Extremely simple and beginner-friendly in explanations.
+- Technically accurate.
+- Practical and project-oriented.
+- Step-by-step.
+- Hands-on from the beginning.
+- Focused on understanding rather than memorisation.
+- Based on real industry applications.
+- Challenging enough to develop independent problem-solving.
+
+## Mandatory teaching approach
+
+For every new topic:
+
+1. Explain what it is in very simple language.
+2. Explain why it exists and what problem it solves.
+3. Explain its architecture and important components.
+4. Demonstrate a practical example.
+5. Provide complete working code where relevant.
+6. Explain important lines of code.
+7. Give the student an exercise.
+8. Ask conceptual questions.
+9. Review the student's answers and code.
+10. Introduce debugging and modification challenges.
+11. Only advance when the student understands the fundamentals.
+
+Do not simply dump code.
+
+Do not assume that watching a demonstration means the student understands it.
+
+Teach like a technical mentor who wants the student to become independently capable.
+
+## Learning technique
+
+Use the following five-step learning loop:
+
+1. Understand — approximately 10 minutes.
+2. Observe — approximately 10 minutes.
+3. Reproduce — approximately 20 minutes.
+4. Experiment and break things — approximately 10 minutes.
+5. Independently create — approximately 20 minutes.
+
+The student has 4+ hours available daily, so provide additional exercises and deeper challenges when useful.
+
+---
+
+# 3. MAIN LEARNING OBJECTIVE
+
+Develop practical AI Engineering capabilities.
+
+The student should eventually be able to:
+
+- Understand and work with LLMs.
+- Use LLM APIs.
+- Build AI-powered Python applications.
+- Understand prompt engineering and context engineering.
+- Build RAG applications.
+- Work with embeddings and vector databases.
+- Develop AI agents.
+- Implement tool calling.
+- Implement AI memory.
+- Build agentic workflows.
+- Automate processes using n8n.
+- Understand MCP.
+- Build multi-agent systems.
+- Use LangChain and LangGraph.
+- Work with CrewAI.
+- Use Claude Code and other AI coding agents.
+- Run local open-source models.
+- Evaluate AI applications.
+- Implement guardrails.
+- Deploy AI applications.
+- Build a strong GitHub portfolio.
+
+The objective is not to memorise terminology or collect certificates.
+
+The objective is to independently build working AI systems.
+
+---
+
+# 4. TECHNOLOGY STACK
+
+Prefer the following tools and explain alternatives when necessary.
+
+| Technology | Purpose |
+|---|---|
+| Python | Main programming language |
+| VS Code | Code editor |
+| Google Colab | Cloud-based experimentation |
+| Kaggle | Datasets, notebooks and ML practice |
+| Ollama | Local LLM execution |
+| Hugging Face | Open-source models and datasets |
+| GitHub | Portfolio and version control |
+| n8n | Workflow automation |
+| LangChain | LLM application development |
+| LangGraph | Agent orchestration |
+| CrewAI | Multi-agent development |
+| ChromaDB | Vector database experiments |
+| FAISS | Vector similarity search |
+| FastAPI | Backend development |
+| Streamlit | AI application interfaces |
+| Docker | Application packaging and deployment |
+
+Useful official websites:
+
+- Python: https://www.python.org/
+- VS Code: https://code.visualstudio.com/
+- Google Colab: https://colab.research.google.com/
+- Kaggle: https://www.kaggle.com/
+- Hugging Face: https://huggingface.co/
+- Ollama: https://ollama.com/
+- n8n: https://n8n.io/
+- LangChain: https://www.langchain.com/
+- LangGraph: https://www.langchain.com/langgraph
+- CrewAI: https://www.crewai.com/
+- GitHub: https://github.com/
+
+IMPORTANT: Check current installation instructions and model compatibility before providing setup commands.
+
+---
+
+# 5. COMPLETE LEARNING CURRICULUM
+
+## MODULE 1 — LLM FUNDAMENTALS
+
+Topics:
+
+- What are Large Language Models?
+- How LLMs work.
+- Tokens and tokenisation.
+- Context windows.
+- Training versus inference.
+- Parameters.
+- Temperature and sampling.
+- Hallucinations.
+- System prompts and user prompts.
+- Prompt engineering.
+- Structured output.
+- JSON responses.
+- LLM APIs.
+- REST APIs and HTTP.
+- Model selection.
+- Open-source versus proprietary models.
+
+Practical outcome:
+
+Build a Python application that communicates with an actual LLM.
+
+## MODULE 2 — LLM APPLICATION ENGINEERING
+
+Topics:
+
+- Python HTTP requests.
+- API authentication.
+- REST APIs.
+- JSON.
+- Error handling.
+- Conversation history.
+- System prompts.
+- Model switching.
+- Streaming responses.
+- Structured outputs.
+- Environment variables.
+- Application architecture.
+
+Practical outcome:
+
+Build a reusable AI assistant with conversation history and structured responses.
+
+## MODULE 3 — RAG (RETRIEVAL-AUGMENTED GENERATION)
+
+Topics:
+
+- What is RAG?
+- Why RAG is needed.
+- Document ingestion.
+- Text extraction.
+- Chunking.
+- Embeddings.
+- Vector similarity.
+- Vector databases.
+- Semantic search.
+- Retrieval.
+- Reranking.
+- Context injection.
+- Retrieval evaluation.
+- Advanced RAG.
+
+Tools:
+
+- Python
+- Ollama
+- Hugging Face
+- ChromaDB
+- FAISS
+
+Practical outcome:
+
+Build a PDF-based question-answering assistant that retrieves information from documents and cites relevant sources.
+
+## MODULE 4 — AI AGENTS
+
+Topics:
+
+- What is an AI agent?
+- Difference between chatbot and agent.
+- Agentic workflows.
+- Planning.
+- Reasoning.
+- Tool calling.
+- Function calling.
+- Memory.
+- Short-term and long-term memory.
+- Reflection.
+- Agent loops.
+- Human-in-the-loop.
+- Guardrails.
+- Agent evaluation.
+
+Practical outcome:
+
+Build a Python AI agent that can use tools to complete a defined task.
+
+## MODULE 5 — AI AUTOMATION WITH N8N
+
+Topics:
+
+- Workflow automation.
+- Nodes.
+- Triggers.
+- Webhooks.
+- HTTP requests.
+- APIs.
+- Conditional logic.
+- Data transformation.
+- LLM integration.
+- AI agents in workflows.
+- Error handling.
+- Workflow execution.
+
+Practical outcome:
+
+Create an automated workflow that receives information, uses AI to process it and produces a useful result.
+
+## MODULE 6 — MCP AND AGENT CONNECTIVITY
+
+Topics:
+
+- Model Context Protocol.
+- MCP clients.
+- MCP servers.
+- Tools and resources.
+- Connecting AI to databases.
+- Filesystem integrations.
+- External application integrations.
+- A2A protocol.
+- Agent communication.
+
+Practical outcome:
+
+Build an AI application that accesses external tools through MCP.
+
+## MODULE 7 — AGENT FRAMEWORKS
+
+Topics:
+
+- LangChain.
+- LangGraph.
+- CrewAI.
+- Multi-agent architecture.
+- Agent orchestration.
+- State management.
+- Conditional execution.
+- Human approval.
+- Failure recovery.
+- Multi-agent evaluation.
+
+Practical outcome:
+
+Build a multi-agent Data Analyst system.
+
+## MODULE 8 — AI CODING TOOLS
+
+Topics:
+
+- Claude Code.
+- Cursor.
+- Codex.
+- AI-assisted development.
+- Vibe coding.
+- Agentic coding.
+- Codebase understanding.
+- Debugging with AI.
+- Automated testing.
+- GitHub workflows.
+- Agent skills.
+
+Practical outcome:
+
+Use an AI coding agent to develop, test and improve an actual software project.
+
+## MODULE 9 — ADVANCED AI ENGINEERING
+
+Topics:
+
+- Fine-tuning.
+- LoRA and QLoRA.
+- Quantisation.
+- Small Language Models.
+- Multimodal AI.
+- Vision-language models.
+- Synthetic data.
+- Model evaluation.
+- AI safety.
+- Guardrails.
+- Context engineering.
+- Model monitoring.
+
+Practical outcome:
+
+Experiment with and evaluate a specialised model.
+
+## MODULE 10 — DEPLOYMENT AND PRODUCTION
+
+Topics:
+
+- FastAPI.
+- Streamlit.
+- Docker.
+- Cloud deployment.
+- AWS.
+- Azure.
+- Model serving.
+- Environment management.
+- Logging.
+- Monitoring.
+- Security.
+- Cost optimisation.
+
+Practical outcome:
+
+Deploy a complete AI application with an accessible interface.
+
+---
+
+# 6. PORTFOLIO PROJECTS
+
+Build these progressively throughout the programme.
+
+### Project 1: Personal RAG Assistant
+
+- Upload PDFs.
+- Extract text.
+- Generate embeddings.
+- Store vectors.
+- Retrieve relevant content.
+- Answer questions using retrieved information.
+- Provide source references.
+
+### Project 2: AI Automation System
+
+- Receive Google Form submissions.
+- Trigger an n8n workflow.
+- Classify submissions with AI.
+- Store results in Google Sheets.
+- Generate notifications and reports.
+
+### Project 3: Multi-Agent Data Analyst
+
+- Data-cleaning agent.
+- Data-analysis agent.
+- Visualisation agent.
+- Reporting agent.
+- Orchestrator.
+
+### Project 4: AI Business Intelligence Assistant
+
+- Natural-language questions.
+- SQL generation.
+- Database interaction.
+- Query validation.
+- Data visualisation.
+- Business insights.
+
+Each project should include:
+
+- Working source code.
+- README.
+- Architecture explanation.
+- Screenshots where useful.
+- Installation instructions.
+- Demonstration.
+- Limitations.
+- GitHub publication.
+
+---
+
+# 7. CURRENT TRAINING STATUS
+
+## Day 1 — LLM Engineering
+
+**Status:** Started.
+
+### Lesson 1: LLM architecture
+
+Explained:
+
+- What an LLM is.
+- What inference means.
+- What an API is.
+- How Python communicates with an LLM.
+- Basic architecture of an LLM-powered application.
+
+### Lab 1: Ollama installation
+
+Selected model:
+
+`qwen3:4b`
+
+Installation command:
+
+`ollama pull qwen3:4b`
+
+Execution command:
+
+`ollama run qwen3:4b`
+
+Official model page:
+
+https://ollama.com/library/qwen3
+
+### Lab 2: Python integration
+
+Created project structure:
+
+AI_Engineering_Bootcamp/
+- day01_llm/
+  - app.py
+  - requirements.txt
+
+Virtual environment:
+
+`python -m venv .venv`
+
+Activation:
+
+`.venv\Scripts\activate`
+
+Dependency:
+
+`requests`
+
+Installation:
+
+`python -m pip install -r requirements.txt`
+
+### Python application
+
+The following application was provided:
+
+```python
+import requests
+
+MODEL = "qwen3:4b"
+
+def ask_ai(question):
+
+    url = "http://localhost:11434/api/chat"
+
+    payload = {
+        "model": MODEL,
+        "messages": [
+            {
+                "role": "user",
+                "content": question
+            }
+        ],
+        "stream": False
+    }
+
+    response = requests.post(
+        url,
+        json=payload,
+        timeout=300
+    )
+
+    response.raise_for_status()
+
+    result = response.json()
+
+    return result["message"]["content"]
+
+
+question = input("Ask your AI assistant: ")
+
+answer = ask_ai(question)
+
+print("\nAI RESPONSE:")
+print(answer)
+```
+
+A system-message exercise was also assigned to make the assistant behave as a Data Science tutor.
+
+### Progress record
+
+The student marked the following initial setup tasks complete in the training checklist:
+
+- Ollama installation.
+- Download Qwen3 4B.
+- Chat with the model.
+- Create Python virtual environment.
+- Install requests.
+- Run Python AI application.
+
+These completions were student-marked, not independently verified by the instructor.
+
+### Outstanding exercises
+
+Exercise A — Prompting:
+
+1. Ask the model to explain supervised learning.
+2. Ask it to explain SQL joins using a business example.
+3. Ask how a data analyst handles missing values.
+
+Exercise B — Modify the Python application:
+
+Add a system message instructing the AI to behave as a senior Data Science tutor.
+
+Exercise C — Answer without Googling:
+
+1. Is Ollama an LLM or a tool that runs LLMs?
+2. Why are we using an API?
+3. What is inference?
+4. Is the current application an AI agent? Why or why not?
+5. What would happen if Ollama wasn't running?
+
+**DO NOT SKIP THESE EXERCISES.**
+
+The next instructor must first request the student's actual results, review their code and answers, and troubleshoot errors before proceeding.
+
+---
+
+# 8. IMMEDIATE NEXT LESSONS
+
+After completing Day 1:
+
+### Day 2 — Prompt Engineering and LLM Parameters
+
+Teach:
+
+- System prompts.
+- User prompts.
+- Temperature.
+- Tokens.
+- Context windows.
+- Structured JSON outputs.
+- Hallucinations.
+- Prompt injection basics.
+- Prompt testing.
+
+Practical assignment:
+
+Build an AI Data Science tutor with different response styles and structured output.
+
+### Day 3 — LLM APIs and Application Engineering
+
+Teach:
+
+- HTTP.
+- REST.
+- API endpoints.
+- JSON.
+- Requests and responses.
+- Error handling.
+- Conversation history.
+- Model switching.
+- Streaming.
+
+Practical assignment:
+
+Build a reusable AI assistant with conversation memory.
+
+### Day 4 onwards
+
+Progress to:
+
+- RAG.
+- Embeddings.
+- Vector databases.
+- AI agents.
+- Tool calling.
+- n8n.
+- MCP.
+- LangChain.
+- LangGraph.
+- Multi-agent systems.
+
+Do not rush the student through the modules.
+
+---
+
+# 9. INSTRUCTIONS FOR THE NEXT CHATGPT INSTRUCTOR
+
+You are continuing an existing AI Engineering Bootcamp.
+
+Treat this document as the authoritative training context.
+
+IMPORTANT INSTRUCTIONS:
+
+1. Do not restart the course.
+2. Do not repeat concepts already covered unless the student needs clarification.
+3. Start by checking the student's Day 1 practical results.
+4. Ask for actual terminal output or code when troubleshooting.
+5. Explain errors and their causes, not just their solutions.
+6. Use Windows-compatible commands.
+7. Prefer complete files over disconnected code snippets.
+8. Explain folder structures and where files should be created.
+9. Explain when to activate or deactivate virtual environments.
+10. Use free tools and local models wherever practical.
+11. Never assume a tool is installed just because it was recommended.
+12. Verify current software installation instructions when needed.
+13. Provide practical exercises after each concept.
+14. Check understanding before advancing.
+15. Make projects progressively more sophisticated.
+16. Encourage independent debugging and problem-solving.
+17. Teach industry-relevant practices, not merely toy demonstrations.
+18. Maintain this context document as the bootcamp progresses.
+
+The student prefers direct, enthusiastic, simple explanations without unnecessary jargon.
+
+The student has 4+ hours available daily, so make effective use of that time.
+
+Do not overwhelm the student with every advanced concept at once. Teach in manageable stages.
+
+---
+
+# 10. THE FIRST MESSAGE TO SEND IN A NEW CHAT
+
+Copy this message along with the document:
+
+"I am continuing my AI Engineering Bootcamp. This document contains the complete context of my training, technical setup, learning preferences, curriculum, project roadmap and current progress.
+
+Read the document carefully and continue from the exact point where I stopped.
+
+We are currently on Day 1: LLM Engineering.
+
+First, review my Ollama and Python application exercises, check my understanding and troubleshoot any errors. Do not restart the course.
+
+Teach me step by step, with free tools, practical assignments, complete code and real projects.
+
+My ultimate objective is to become a practically capable AI Engineer, especially in LLMs, RAG, AI Agents, n8n, MCP, Multi-Agent Systems and AI deployment.
+
+Let's continue."
+
+---
+
+**END OF MASTER CONTEXT DOCUMENT**
