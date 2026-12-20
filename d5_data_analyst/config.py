@@ -1,0 +1,5 @@
+OLLAMA_BASE_URL = "http://localhost:11434"
+MODEL_NAME = "qwen2.5:1.5b"
+DATA_FOLDER = "data"
+MAX_AGENT_STEPS = 6
+MAX_ROWS_TO_DISPLAY = 10
