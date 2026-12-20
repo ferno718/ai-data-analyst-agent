@@ -15,7 +15,7 @@ def ask_model(messages):
         "format": "json",
         "options": {
             "temperature": 0.1,
-            "num_predict": 350
+            "num_predict": 450
         }
     }
 
